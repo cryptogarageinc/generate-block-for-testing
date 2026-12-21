@@ -81,12 +81,12 @@ jobs:
           ls -l generateblock*
       - name: Upload Release Asset
         if: matrix.os != 'windows'
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           files: ${{ matrix.filename }}.gz
       - name: Upload Release Asset for windows
         if: matrix.os == 'windows'
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           files: ${{ matrix.filename }}.zip
 
@@ -117,6 +117,6 @@ jobs:
           echo "---- dump gzip file ----"
           ls -l generateblock*
       - name: Upload Release Asset
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           files: ${{ env.FILENAME }}.gz
